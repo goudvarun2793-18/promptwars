@@ -1,0 +1,6 @@
+{
+  "name": "Northstar Career OS",
+  "description": "A personal AI Career OS that guides students step by step from career confusion after Class 10 or college through stream selection, roadmaps, skill building, projects, hackathons, internships, and job readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
